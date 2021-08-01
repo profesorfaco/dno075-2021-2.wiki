@@ -1,6 +1,22 @@
 **JavaScript es un lenguaje de programación con el que se pueden escribir secuencias de instrucciones con las que una computadora realizará una tarea determinada desde y para una página web**. 
 
-Por ejemplo, con JavaScript puedo preguntarle al computador qué hora es, para saludar a quien visite con un *buenos días*, *buenas tardes* o *buenas noches*.
+Por ejemplo, con JavaScript puedo preguntarle al computador qué hora es, para saludar a quien visite con un *Buenos días*, *Buenas tardes* o *Buenas noches*
+
+```
+<script>
+var laHora = new Date().getHours();
+var elSaludo;
+if (5 < laHora && laHora < 12) {
+    elSaludo = "Buenos días";
+} else if (11 < laHora && laHora < 21) {
+    elSaludo = "Buenas tardes";
+} else {
+    elSaludo = "Buenas noches";
+}
+console.log(elSaludo);
+</script>
+```
+Pueden copiar lo contenido entre `<script>` y `<script>`, sin incluirlos, luego abrir la [consola de su navegador](https://wise.com/es/help/articles/2954851/como-abrir-la-consola-de-tu-navegador) y pegar allí el código. Después de presionar la tecla *Enter* lo verán funcionar. 
 
 Otros lenguajes que se explican en este wiki son descriptivos. Esta diferencia exige pasar desde estructuras básicas para describir (como el elemento HTML o la regla CSS) hacia estructuras más complejas para instruir. Aquí podrían considerarse, por ejemplo, las: 
 
