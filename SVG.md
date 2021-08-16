@@ -1,4 +1,4 @@
-SVG (Scalable Vector Graphics) es un dialecto con el que se describen gráficos vectoriales (qué formas los componen y cuáles son sus atributos). 
+**SVG (Scalable Vector Graphics) es un dialecto que describen gráficos vectoriales (qué formas los componen y cuáles son sus atributos)**. 
 
 En los gráficos vectoriales podemos encontrarnos con lineas rectas, líneas quebradas, círculos, elipses, rectángulos, polígonos simples y trazados complejos, formas que serán descritas con los atributos correspondientes a su geometría:
 
@@ -18,7 +18,7 @@ En los gráficos vectoriales podemos encontrarnos con lineas rectas, líneas que
 <path d="M150 0 L75 200 L225 200 Z" />
 ```
 
-Estas formas también pueden ser afectas mediante CSS, con propiedades particulares, distintas de las que afectan al hipertexto (del HTML), así, por ejemplo, podría agregar la clase `enrojecido` como atributo en un círculo, y este se pintaría de rojo con un borde negro de 1 pixel de ancho. 
+Estas formas también pueden ser afectas mediante [CSS](https://github.com/profesorfaco/dno075-2021-2/wiki/CSS), con propiedades particulares, distintas de las que afectan al contenido del [HTML](https://github.com/profesorfaco/dno075-2021-2/wiki/HTML), así, por ejemplo, podría agregar la clase `enrojecido` como atributo en un círculo, y este se pintaría de rojo con un borde negro de 1 pixel de ancho. 
 
 ```
 .enrojecido{
@@ -30,7 +30,7 @@ Estas formas también pueden ser afectas mediante CSS, con propiedades particula
 
 No confundamos las propiedades `fill` y `stroke` con `color` y `border`; las dos primeras pueden afectar a elementos gráficos en el SVG, mientras que las dos últimas pueden afectar a elementos HTML.
 
-Esta regla de CSS podría afectar al elemento gráfico si se incrusta, vincula o importa en la cabeza del documento HTML que contendrá al SVG, y también lo puede afectarlo si se le incluye dentro del mismo SVG:
+Esta regla de [CSS](https://github.com/profesorfaco/dno075-2021-2/wiki/CSS) podría afectar al elemento gráfico si se incrusta, vincula o importa en la cabeza del documento HTML que contendrá al SVG, y también lo puede afectarlo si se le incluye dentro del mismo SVG:
 
 ```
 <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
@@ -42,7 +42,7 @@ Esta regla de CSS podría afectar al elemento gráfico si se incrusta, vincula o
 </svg>
 ```
 
-En el ejemplo recién presentado tenemos dos reglas de CSS, la primera tiene como selector a cualquier elemento de clase "enrojecido" y la segunda tiene como selector a cualquier elemento de la misma clase para cuando el mouse le pasa por encima. En la segunda regla se usan las propiedades CSS [transform](https://developer.mozilla.org/es/docs/Web/CSS/transform) y [transition](https://developer.mozilla.org/es/docs/Web/CSS/transition).
+En el ejemplo recién presentado tenemos dos reglas de [CSS](https://github.com/profesorfaco/dno075-2021-2/wiki/CSS), la primera tiene como selector a cualquier elemento de clase "enrojecido" y la segunda tiene como selector a cualquier elemento de la misma clase para cuando el mouse le pasa por encima. En la segunda regla se usan las propiedades CSS [transform](https://developer.mozilla.org/es/docs/Web/CSS/transform) y [transition](https://developer.mozilla.org/es/docs/Web/CSS/transition).
 
 En el SVG tenemos un elemento gráfico de clase "enrojecido", que se ubica justo al centro, esto por sus atributos y los atributos del SVG; noten que el `circle` tiene su centro horizontal (`cx`) en 50 y su centro vertical (`cy`) en 50, mientras el `svg` tiene un ancho de 100 y alto de 100, que se mantienen  por su `viewBox`.
 
