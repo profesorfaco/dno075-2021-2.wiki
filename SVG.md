@@ -1,4 +1,4 @@
-**SVG (Scalable Vector Graphics) es un dialecto que describen gráficos vectoriales (qué formas los componen y cuáles son sus atributos)**. 
+**SVG (Scalable Vector Graphics) es un dialecto que describen gráficos vectoriales (qué formas componen un gráfico y cuáles son los atributos de cada forma)**. 
 
 En los gráficos vectoriales podemos encontrarnos con lineas rectas, líneas quebradas, círculos, elipses, rectángulos, polígonos simples y trazados complejos, formas que serán descritas con los atributos correspondientes a su geometría:
 
