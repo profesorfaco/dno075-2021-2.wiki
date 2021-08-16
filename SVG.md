@@ -50,10 +50,8 @@ Cuando creamos un SVG con un editor de gráfica vectorial como Adobe Illustrator
 
 Conviene acotar que el código que resulta de guardar o exportar un SVG desde Adobe Illustrator no es tan pulcro, y podría limpiarse con el uso de algunas herramientas en línea:
 
-- https://www.svgminify.com/
-
 - https://jakearchibald.github.io/svgomg/
 
-- https://petercollingridge.appspot.com/svg-optimiser
+- https://www.svgminify.com/
 
 Entre la gráfica vectorial descrita en el SVG podemos vincular gráficos rasterizados (imágenes de mapa de bits), para dibujar sobre ellos y/o enmascararlos. Lo clave es saber mantener el vínculo en algún lugar donde siempre pueda encontrarse (nunca perdido entre carpetas de escritorio). 
